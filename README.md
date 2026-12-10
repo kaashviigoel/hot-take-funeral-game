@@ -8,7 +8,7 @@ Live game: [hot-take-funeral-game.vercel.app](https://hot-take-funeral-game.verc
 
 1. Choose the number of players and rounds.
 2. Pass the phone so everyone enters their own name once.
-3. The game deals a random situation from a pool of 20 prompts.
+3. The game deals a random situation from a pool of 45 prompts.
 4. Each player privately enters a song for that situation.
 5. The phone is passed again: each player votes privately for the anonymous track that fits the situation the least.
 6. After every vote, the chosen track and player are revealed.
@@ -57,7 +57,7 @@ index.html   Vite entry page
 
 ## Current categories
 
-There are 20 situation-based categories, including: the alimony ending, becoming CEO of a glitter company, being chased through IKEA by a tiny horse, getting a 1 a.m. “hey stranger” text, discovering a note in the shared fridge, and sprinting for a closing airport gate. Every round randomly deals one situation for all players to answer.
+There are 45 situation-based categories, including: the alimony ending, becoming CEO of a glitter company, being chased through IKEA by a tiny horse, getting a 1 a.m. “hey stranger” text, discovering a note in the shared fridge, a company-van student-loan windfall, and sprinting for a closing airport gate. Every round randomly deals one situation for all players to answer.
 
 ## Notes
 
